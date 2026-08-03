@@ -1,27 +1,29 @@
 # OS files
-.DS_Store
-Thumbs.db
-desktop.ini
+# .DS_Store
+# Thumbs.db
+# desktop.ini
 
 # Editor / IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+# .vscode/
+# .idea/
+# *.swp
+# *.swo
+# *~
 
 # Environment / secrets
 .env
 .env.*
 !.env.example
-.\data\faqs.csv
+data\faqs.csv
+test.py
+credentials\service-account.json
 
 # Logs
-*.log
-logs/
+# *.log
+# logs/
 
 # Dependencies
-node_modules/
+# node_modules/
 vendor/
 __pycache__/
 *.pyc
@@ -29,19 +31,19 @@ __pycache__/
 venv/
 
 # Build output
-dist/
-build/
-out/
-*.egg-info/
-target/
+# dist/
+# build/
+# out/
+# *.egg-info/
+# target/
 
 # Test / coverage
-coverage/
-.coverage
-.pytest_cache/
-.nyc_output/
+# coverage/
+# .coverage
+# .pytest_cache/
+# .nyc_output/
 
 # Misc
-*.tmp
-*.bak
-.cache/
+# *.tmp
+# *.bak
+# .cache/
