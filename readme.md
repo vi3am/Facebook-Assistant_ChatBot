@@ -148,7 +148,15 @@ Set Meta's verify token to the same value as `FB_VERIFY_TOKEN`. Subscribe the Pa
 - FAQ search, Pinecone, and Google Sheets clients initialize at application import time. Valid service credentials are required to start the app.
 - The current reservation tool arguments still use `service`, while the Bopha Khmer Kitchen prompt requests party size. Align these fields before relying on reservation automation in production.
 - Confirm the configured Graph API version and Meta webhook requirements before production deployment.
+---
 
+## 🙋‍♂️ Author
+
+**Roeun Keovisal**  
+Student at IT Academy Step Cambodia  
+GitHub: [https://github.com/vi3am](https://github.com/vi3am/Facebook-Assistant_ChatBot/)
+
+---
 ## License
 
 No license has been specified for this project.
