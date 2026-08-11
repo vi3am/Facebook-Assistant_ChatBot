@@ -150,7 +150,7 @@ Set Meta's verify token to the same value as `FB_VERIFY_TOKEN`. Subscribe the Pa
 - Confirm the configured Graph API version and Meta webhook requirements before production deployment.
 ---
 
-## 🙋‍♂️ Author
+## Author
 
 **Roeun Keovisal**  
 Student at IT Academy Step Cambodia  
