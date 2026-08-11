@@ -14,12 +14,6 @@ logger = logging.getLogger(__name__)
 _agent = None  # singleton, set once in build_agent()
 
 
-GEMINI_MODELS = [
-    "gemini-2.5-flash-lite",
-    "gemini-2.5-pro",
-    "gemini-2.0-flash",
-    "gemini-2.0-flash-lite",
-]
 
 def build_agent():
     global _agent
